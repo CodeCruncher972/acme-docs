@@ -1,0 +1,18 @@
+name: Documentation issue
+description: Report missing or incorrect docs
+title: "[docs] "
+labels: ["documentation"]
+assignees: ["CodeCruncher972"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page URL or path
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing?
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ACME Developer Docs</title>
+    <meta name="description" content="ACME developer documentation — payments API, webhooks and infrastructure." />
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body>
+    <header><h1>ACME Developer Docs</h1></header>
+    <main class="wrap">
+      <p>Guides and API references for integrating with ACME Commerce.</p>
+      <ul>
+        <li><a href="/getting-started.html">Getting started</a></li>
+        <li><a href="/api-reference.html">API reference</a></li>
+        <li><a href="/webhooks.html">Webhooks</a></li>
+      </ul>
+      <h2>Quick example</h2>
+      <pre><code>curl -X POST https://api.acme.example/v1/payment-intents \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Idempotency-Key: $(uuidgen)" \
+  -d '{"amount": 4200, "currency": "USD"}'</code></pre>
+    </main>
+  </body>
+</html>
