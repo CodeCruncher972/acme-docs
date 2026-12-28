@@ -1,3 +1,5 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Webhooks — ACME Docs</title><link rel="stylesheet" href="/assets/style.css"></head>
-<body><main class="wrap"><h1>Webhooks</h1><p>Every webhook carries <code>X-Acme-Signature: sha256=...</code>, an HMAC of the raw request body.</p><p>Events: <code>payment_intent.succeeded</code>, <code>payment_intent.payment_failed</code>, <code>charge.refunded</code>.</p></main></body></html>
+<body><main class="wrap"><h1>Webhooks</h1><p>Every webhook carries <code>X-Acme-Signature: sha256=...</code>, an HMAC of the raw request body.</p>
+<h2>Events</h2><table><tr><th>Event</th><th>Description</th></tr><tr><td><code>payment_intent.succeeded</code></td><td>Payment captured</td></tr><tr><td><code>payment_intent.payment_failed</code></td><td>Provider declined</td></tr><tr><td><code>charge.refunded</code></td><td>Refund settled</td></tr></table>
+<h2>Retries</h2><p>Delivery is attempted up to 8 times over 24 hours with exponential backoff; dedupe on <code>event.id</code>.</p></main></body></html>
